@@ -14,6 +14,7 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
 
+  //globalTimeout:720000,
   //timeout:90000, // default timeout 30 sec
   //expect:{
     //  timeout:30000 //default timeout 5 sec
