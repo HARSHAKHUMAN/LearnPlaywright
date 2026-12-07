@@ -7,8 +7,14 @@ on:
   schedule:
     - cron: '30 22 * * *' # every day at 10:30 PM UTC
 
+    
+
 jobs:
   test:
+    environment: QA
+    env:
+      App_Username: ${{ secrets.App_Username }}
+      App_Password: ${{ secrets.App_Password }}
     timeout-minutes: 60
     runs-on: ubuntu-latest #windows-latest #macos-latest
     steps:
