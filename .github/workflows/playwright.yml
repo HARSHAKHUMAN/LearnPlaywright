@@ -16,7 +16,7 @@ jobs:
       App_Username: ${{ secrets.App_Username }}
       App_Password: ${{ secrets.App_Password }}
     timeout-minutes: 60
-    runs-on: ubuntu-latest #windows-latest #macos-latest
+    runs-on: ubuntu-22.04 #windows-latest #macos-latest
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
