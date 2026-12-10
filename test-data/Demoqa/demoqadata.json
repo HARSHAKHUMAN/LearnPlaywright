@@ -1,0 +1,13 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "gender": "Male",
+  "mobile": "1234567890",
+  "dateOfBirth": "10 Dec 1990",
+  "subjects": ["Maths"],
+  "hobbies": ["Sports", "Reading"],
+  "currentAddress": "123 Dummy Street, Test City",
+  "state": "NCR",
+  "city": "Delhi"
+}

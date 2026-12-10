@@ -1,0 +1,3 @@
+[    1429ms] [LOG] text-box @ https://demoqa.com/assets/index-D_rDx8ml.js:39
+[    1861ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850036:23
